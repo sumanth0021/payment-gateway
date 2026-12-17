@@ -1,0 +1,138 @@
+.payment-form {
+    width: 100%;
+    max-width: 4 00px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 32px;
+}
+
+.payment-form h2 {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: -0.8px;
+    margin-bottom: 8px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    min-width: 0;
+    height: 48px;
+    padding: 0 14px;
+
+    background: #fafafa;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    font-size: 15px;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.form-group input::placeholder {
+    color: var(--muted);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    background: #ffffff;
+    border-color: #111111;
+    outline: 1px solid #111111;
+    outline-offset: 0;
+}
+
+.form-row {
+    display: flex;
+    gap: 12px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+.pay-button {
+    margin: 0 auto;
+    width: 50%;
+    height: 48px;
+
+    border: none;
+    border-radius: 15px;
+    background: var(--accent);
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: background 0.2s;
+}
+
+.pay-button:not(:disabled):hover {
+    background: #333333;
+}
+
+.pay-button:disabled {
+    background: #c9c8c8;
+    color: #737373;
+}
+
+.form-group input[aria-invalid="true"],
+.form-group select[aria-invalid="true"] {
+    border-color: #dc2626;
+}
+
+.form-group input[aria-invalid="true"]:focus,
+.form-group select[aria-invalid="true"]:focus {
+    outline: 1px solid #dc2626;
+}
+
+.error-message {
+    color: #dc2626;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+
+.attempt-count {
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+}
+
+.form-group input:disabled,
+.form-group select:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+    .payment-form {
+        padding: 20px;
+        gap: 14px;
+    }
+
+    .form-group {
+        gap: 6px;
+    }
+}
+@media (min-width: 1024px) {
+    .payment-form {
+        max-width: 550px;
+    }
+}

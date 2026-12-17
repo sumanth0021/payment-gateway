@@ -1,0 +1,156 @@
+.transaction-history {
+    width: 100%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 32px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+}
+
+.transaction-history h2 {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: -0.8px;
+}
+
+.history-subtitle {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.transaction-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.transaction-item {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.transaction-summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    padding: 20px;
+    background: transparent;
+    color: var(--text);
+    border: none;
+    border-radius: 14px;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.transaction-summary:hover {
+    background: #f7f7f7;
+}
+
+.transaction-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+    min-width: 0;
+}
+
+.transaction-info strong {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.transaction-info span {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.transaction-status {
+    font-size: 12px;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 20px;
+    text-transform: capitalize;
+}
+
+.transaction-status.success {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.transaction-status.failed {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.transaction-status.timeout {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.transaction-details {
+    padding: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.transaction-details dl {
+    display: grid;
+    grid-template-columns: 140px minmax(0, 1fr);
+    gap: 14px;
+    margin: 0;
+    font-size: 13px;
+}
+
+.transaction-details dt {
+    color: var(--muted);
+}
+
+.transaction-details dd {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.history-empty {
+    padding: 40px 10px;
+    text-align: center;
+}
+
+.history-empty p {
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.history-empty span {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+@media (max-width: 480px) {
+    .transaction-history {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .transaction-summary {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .transaction-status {
+        padding: 5px 8px;
+        font-size: 11px;
+    }
+
+    .transaction-details dl {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .transaction-details dd {
+        margin-bottom: 8px;
+    }
+}
