@@ -106,6 +106,6 @@ Zustand persistence middleware stores only transaction history in LocalStorage.
 
 ## Author
 
-Sumanth K G
+Sumanth
 
 Developed as part of the DScribe React.js Intern frontend assignment.
